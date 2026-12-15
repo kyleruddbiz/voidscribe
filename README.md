@@ -61,9 +61,9 @@ peer dependency below 7: `@astrojs/check` and `svelte-check` (`^5 || ^6`, both u
 `@astrojs/svelte` (`^5.3.3 || ^6`) and `typescript-eslint` (`<6.1.0`). Upgrading to TypeScript 7 breaks
 the build and lint until they all add support for it.
 
-`npm audit` reports `picomatch` (GHSA-fc5q-39xc-vjpf, ReDoS via extglobs) ≤ 4.0.7 through `astro`, `vite`,
-and `svelte-check`. No patched `picomatch` exists yet. Only build- and dev-time globs we author
-reach it, and nothing ships to the static site.
+`npm audit` reports `css-what` (GHSA-2xp8-p559-r942 and related) through `astro` → `svgo`. The fix is in
+`css-what` 8.1.0, which no `svgo` release accepts yet. It only touches SVGs we write, at build time,
+and nothing ships to the static site.
 
 ## Testing changes
 

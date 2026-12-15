@@ -17,5 +17,4 @@ export const mtgSimulator: PortfolioEntry = {
   skills: [Skill.gameDevelopment, Skill.agenticCoding],
   description: renderToHtml(Description),
   preview: await buildPreview(preview),
-  page: { slug: 'mtg-simulator' },
 };
